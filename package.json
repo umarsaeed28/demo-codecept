@@ -1,0 +1,24 @@
+{
+  "name": "codeceptjs-mortgage-demo",
+  "version": "1.0.0",
+  "description": "Demo CodeceptJS project with mortgage calculator test using Page Object Model - built for mortgagecalculator.org",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx codeceptjs run",
+    "test:headed": "npx codeceptjs run --headed",
+    "test:verbose": "npx codeceptjs run --verbose"
+  },
+  "keywords": [
+    "codeceptjs",
+    "e2e",
+    "testing",
+    "mortgage-calculator"
+  ],
+  "author": "OttomateQA",
+  "license": "MIT",
+  "devDependencies": {
+    "codeceptjs": "^3.5.1",
+    "playwright": "^1.40.0"
+  }
+}
+
